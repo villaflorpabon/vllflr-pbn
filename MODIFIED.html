@@ -1,0 +1,180 @@
+DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport">
+        content="width=device-width, initial-scale=1.0">
+        <title>La Castellana National High School Website</title>
+
+        <style>
+            body{
+                margin:0;
+                font-family: Arial, sans-serif;
+                background:#f4f6f9;
+            }
+
+            /* NAVBAR */
+            nav{
+                background:#a700aa;
+                color:white;
+                padding:15px;
+                display:flex;
+                justify-content:space-between;
+                align-items:center;
+            }
+
+            nav h1{
+                margin:0;
+            }
+
+            nav ul{
+                list-style:none;
+                display:flex;
+                gap:20px
+                margin:0;
+            }
+
+            nav ul li a {
+                color:purple;
+                text-decoration:none;
+                font-weight:bold;
+            }
+
+            nav ul li a:hover{
+                text-decoration:underline;
+            }
+
+            /* HERO SECTION*/
+            .hero{
+                background:#a700aa;
+                color:pink;
+                text-align:center;
+                padding:80px 20px;
+            }
+
+            ,hero h2{
+                font-size:100px;
+                margin-bottom:10px;
+            }
+
+            /* SECTIONS*/
+            section{
+                padding:40px 20px;
+                text-align:center;
+            }
+
+            .card-container{
+                display:flex;
+                flex-wrap:wrap;
+                justify-content:center;
+                gap:20px
+            }
+
+            .card{
+                background:white;
+                padding:20px;
+                width:250px;
+                border-radius:10px;
+                box-shadow:0 4px 8px rgba(0,0,0,0,1);
+            }
+
+            footer{
+                background:#a700aa;
+                color:white;
+                text-align:center;
+                padding:15px;
+            }
+
+            /* MOBILE*/
+            @media(max-width:600px){
+                .hero h2{
+                    font.size:28px;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <!--NAVIGATION-->
+        <nav>
+            <h1>LCNHS</h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#contact">contact</a></li>
+            </ul>
+        </nav>
+
+        <!--HOME-->
+        <div class="hero"id="home">
+
+            <h2>Welcome to La Castellana National High School-Junior High</h2>
+            <p>Building knowlegde, skills, and future leaders</p>
+        </div>
+
+        <!--ABOUT-->
+        <section id="about">
+            <h2>About LCNHS</h2>
+
+            <img sr
+            <p>
+                La Castellana National High School provides quality education that promotes academic excellence,
+                discipline, and innovation. We aim to develop responsible and skilled students.
+            </p>
+        </section>
+
+        <!--PROGRAMS-->
+        <section id="programs">
+            <h2>Our programs</h2>
+
+            <div class="card">
+                <div clas="card">
+                    <img src="c:\Users\ASITSD\Downloads\3549808c-93df-43f1-bcf7-7ff79af4b2ea.jpg" width="350">
+                    <h3>Special Program in Mathematics</h3>
+                    <p> Strong foundation in Mathematics.</p>
+                </div>
+
+                <div class="card">
+                    <img src="c:\Users\ASITSD\Downloads\7f9f6e4d-80dc-4369-bfe5-f75e71bf9f62.jpg" width="350">
+                    <h3>Special Programs in Arts</h3>
+                    <p>Developing different skills in Music,Dance,Theater,Creative Writing,Media and other skills related to Arts.</p>
+                </div>
+
+                <div class="card">
+                    <img src="c:\Users\ASITSD\Downloads\7ed85293-e054-4cd5-8589-ef40493385a0.jpg" width="350">
+                   <h3>Science Technology Engineering </h3>
+                   <p>Helps  you in exploring and developing new ideas in science field.They offer Research subject that can help you create new things and expand your curiosity.</p>
+                </div>
+
+                <div class="card">
+                    <img src="c:\Users\ASITSD\Downloads\ef55eb55-fd79-45b8-a267-d5641a09b679.jpg" width="350">
+                    <h3>Special Programs in Sports</h3>
+                    <p>Enhancing your skills in Sports. It offers different sports that are enjoyable and you can learn a lot.</p>
+                   </div>
+
+                    <div class="card">
+                        <img src="c:\Users\ASITSD\Downloads\dcab6c7d-3f44-4dba-b7df-132692bfccad.jpg" width="350">
+                        <h3>Regular Class</h3>
+                        <p>Provides valuable knowledge but don't have specializations like special programs. It ensures that students will achieve right value of education and never leave anyone behind.</p>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!--CONTACT-->
+        <section id="contact">
+            <h2>Contact us</h2>
+            <p>Email: lcnhs@email.com</p>
+            <p>Phone:09704658236</p>
+            <p>Address:La Castellana, Philippines</p>
+        </section>
+
+        <!--FOOTER-->
+        <footer>
+            <p> 2026 La Castellana National High School- Junior High| All Rights Reserverd</p>
+        </footer>
+        
+    </body>
+</html>
